@@ -6,21 +6,33 @@
 <title>AJTHEGAMER — A Thank-You World by Gabriel</title>
 <meta name="description" content="A Minecraft-themed thank-you website for ajthegamer, from Gabriel. Friends since 2025.">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='5' fill='%235da33a'/%3E%3Crect y='5' width='16' height='11' fill='%238a5a33'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAeFBMVEWcy2yXxmeTwmOSwWKQv2CNvF2KuVp/v1V+vlSDslOBsFF2tkx1tUt0tEpzs0lxsUdwsEa5hVxvr0VtrUNsrEJrq0FqqkBpqT9oqD5npz2Hh4dmpjxkpDpiojhhoTdgoDZfnzVXly2WbEpQkCZsbGx0WER5VTpZPSnN78OwAAAAnElEQVR42jWNCw7CMAxDw/8/CBuMbTBGGPb9b4hbQRtZT3Gfaodd0XXnoVrvrk3dv0vbV8vthrfHMJ0XfdVcbEG71zzxsJpN+HrSOJJHkgNLgoQFwhkQc0QQBkYISEADN1e2Ak+jyhKHlGDOsJS6FCNZhkg2oZMlLbIfdJfUwrKoZpRCjSnzBj8pKfgg1U6ZYYlAheP/ratuocjvvsNMH5BFYTKgAAAAAElFTkSuQmCC">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div id="toast" class="toast" role="status" aria-live="polite">
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAAD////V//ah++hK7dks4NggxbUaqqcckZoRcnoUXlN/hNeyAAAAAXRSTlMAQObYZgAAAF1JREFUeNpjwApmzoTQnIJCE8CMiS5GWWABEWNltwVghpCQC4gx0dHFuKwKxHByNm4DM8SMTdpBjEku5eVpXUAGl3taWtkCECM8La0YxGBY4WKcBTaZa9WqBUg2AwByXRcdUQ3W3QAAAABJRU5ErkJggg==" alt="" width="40" height="40">
+  <div><p class="toast-kicker">Achievement Unlocked!</p><p class="toast-title" id="toastTitle">Best Friend</p></div>
+</div>
 
 <header class="hero" id="top">
   <div class="sky" aria-hidden="true">
-    <div class="sun"></div>
-    <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
     <div class="stars"></div>
+    <div class="sun"></div><div class="moon"></div>
+    <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="cloud c4"></div>
+    <div id="leaves"></div>
+    <img class="float-item fi1" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAAD////V//ah++hK7dks4NggxbUaqqcckZoRcnoUXlN/hNeyAAAAAXRSTlMAQObYZgAAAF1JREFUeNpjwApmzoTQnIJCE8CMiS5GWWABEWNltwVghpCQC4gx0dHFuKwKxHByNm4DM8SMTdpBjEku5eVpXUAGl3taWtkCECM8La0YxGBY4WKcBTaZa9WqBUg2AwByXRcdUQ3W3QAAAABJRU5ErkJggg==" alt="">
+    <img class="float-item fi2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFxJREFUeNpjQAHsMEYGjFEAodjS2wvAdGBESjiIlWokKGRaDmIYGxs7h4MYzs4uzp5ARmmIa0gwmBEa6hocCTI21DXUdQKIkRrqEgZiMEwLS81kAAHO8soJSC4AAKL1E97Kij+BAAAAAElFTkSuQmCC" alt="">
+    <img class="float-item fi3" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAAz68srx6wnspqJZydoTh5JNhUOPzYoHgsIJSBDqdTeAAAAAXRSTlMAQObYZgAAAEZJREFUeNpjwArKywvANLuQsXoqmFU509iDAQKSLCE0W4TRBDAjpWHyBIgAw+QJEAGGSRMgAgwTJ0AEGDihAlAtUEYHms0AO88PQ5cytswAAAAASUVORK5CYII=" alt="">
+    <img class="float-item fi4" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9/6ja4uLg4nfL1ta5ycnS0gCIpKRkkJBVa2uOynhjAAAAAXRSTlMAQObYZgAAAEpJREFUeNpjwA4aoDRHJZTRrj4BwmgVhTA6SkQqQSyOUhcR10qQCkXBZMHwCSARV9NwsL6ZJaKVENVTxaHap7tDGZyVDFAwAdliAFlNENjnSBVaAAAAAElFTkSuQmCC" alt="">
+    <img class="float-item fi5" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAADb/+uv/c2C9q1B84QX3WIAqiwAlSkAexgAUwAALQC5+lfcAAAAAXRSTlMAQObYZgAAAENJREFUeNpjwApmzoTQnCKuE8CMiSpuUWABIRW31AUghmqQWhmUYdaGxgg2a4UyPEpBDIZpFe1WEAPTgTJgsGoVVpsBDRwS6h42ddsAAAAASUVORK5CYII=" alt="">
+    <img class="float-item fi6" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9++747qXq24TRp11B5n/Fh0IAu0agWyOFQA8RGs9sAAAAAXRSTlMAQObYZgAAAGZJREFUeNpjQAIcHR0NYEazsbEFmDFZUMkSzJjiZOIJZkwMcYwEM6YWqlaCGdOcTDLBmjuTzWYADeAwmeyWkpkygYFhZpOQscdMsIEuLplgxTM6OjrBDE63tAlQRgqEwTBzJgMDAwCBcRls3IDM1wAAAABJRU5ErkJggg==" alt="">
   </div>
   <nav class="topbar" aria-label="Main">
-    <a class="logo" href="#top"><span class="logo-block" aria-hidden="true"></span> AJTHEGAMER</a>
+    <a class="logo" href="#top"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAeFBMVEWcy2yXxmeTwmOSwWKQv2CNvF2KuVp/v1V+vlSDslOBsFF2tkx1tUt0tEpzs0lxsUdwsEa5hVxvr0VtrUNsrEJrq0FqqkBpqT9oqD5npz2Hh4dmpjxkpDpiojhhoTdgoDZfnzVXly2WbEpQkCZsbGx0WER5VTpZPSnN78OwAAAAnElEQVR42jWNCw7CMAxDw/8/CBuMbTBGGPb9b4hbQRtZT3Gfaodd0XXnoVrvrk3dv0vbV8vthrfHMJ0XfdVcbEG71zzxsJpN+HrSOJJHkgNLgoQFwhkQc0QQBkYISEADN1e2Ak+jyhKHlGDOsJS6FCNZhkg2oZMlLbIfdJfUwrKoZpRCjSnzBj8pKfgg1U6ZYYlAheP/ratuocjvvsNMH5BFYTKgAAAAAElFTkSuQmCC" alt="" width="32" height="32"> AJTHEGAMER</a>
     <div class="navlinks">
       <a href="#achievements">Achievements</a>
+      <a href="#crafting">Crafting</a>
       <a href="#quest">Quest Log</a>
       <a href="#letter">Letter</a>
     </div>
@@ -29,59 +41,67 @@
 
   <div class="hero-inner">
     <p class="eyebrow">★ A THANK-YOU WORLD BUILT BY GABRIEL ★</p>
-    <h1 class="title">AJTHEGAMER</h1>
+    <h1 class="title" id="title" aria-label="AJTHEGAMER"></h1>
     <p class="splash" id="splash" aria-live="polite">Best friend ever!</p>
     <p class="subtitle">Some people give gifts. You gave me worlds to play in —<br>and a friendship I’ll never lose. This little world is for you.</p>
     <div class="hero-actions">
-      <a class="mc-btn green" href="#letter">💌 Read the letter</a>
-      <button class="mc-btn" id="appreciateBtn" type="button">Press F to appreciate ❤️</button>
+      <a class="mc-btn green" href="#letter"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAMFBMVEUAAADe3t7W1tbKysq3t7etra2ZmZl/f39sbGxbW1t1Mh5sLBldIhBNGAc5EAMWEAVwwMc9AAAAAXRSTlMAQObYZgAAAHVJREFUeNpjQALCAe8egGhmQbnTa8EMccFVuy4AGU+Ni+NWA4XenQoMlHsFFLqzerGE1LvVbxnundplYbr63QSGez6rBRvfpSQw/FE5FdiY4vaWgf+Qz+Nmt3f/GYBCKRZvgTRQyO0FiAYKgfkgof8MH5DcAABzoDDwD9IkHAAAAABJRU5ErkJggg==" alt="" width="22" height="22"> Read the letter</a>
+      <button class="mc-btn" id="appreciateBtn" type="button"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFxJREFUeNpjQAHsMEYGjFEAodjS2wvAdGBESjiIlWokKGRaDmIYGxs7h4MYzs4uzp5ARmmIa0gwmBEa6hocCTI21DXUdQKIkRrqEgZiMEwLS81kAAHO8soJSC4AAKL1E97Kij+BAAAAAElFTkSuQmCC" alt="" width="22" height="22"> Press F to appreciate</button>
     </div>
-    <div class="hearts" aria-label="Full hearts, full hunger, full friendship">
-      <span aria-hidden="true">❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️</span>
-      <span class="xp-label">Friendship XP</span>
-      <div class="xp-bar"><div class="xp-fill"></div></div>
-      <span aria-hidden="true">🍗🍗🍗🍗🍗🍗🍗🍗🍗🍗</span>
+    <div class="hud" aria-label="Full hearts, full hunger, full friendship">
+      <span class="hud-icons hearts-row" id="heartsRow" aria-hidden="true"></span>
+      <span class="xp-label">Friendship XP · Lv. <span id="xpLevel">2025</span></span>
+      <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+      <span class="hud-icons food-row" id="foodRow" aria-hidden="true"></span>
     </div>
   </div>
 
   <div class="landscape" aria-hidden="true">
     <div class="hill h1"></div><div class="hill h2"></div>
-    <div class="tree t1"><i></i></div><div class="tree t2"><i></i></div><div class="tree t3"><i></i></div>
+    <div class="tree t1"><i class="leaves"></i><i class="trunk"></i></div>
+    <div class="tree t2"><i class="leaves"></i><i class="trunk"></i></div>
+    <div class="tree t3"><i class="leaves"></i><i class="trunk"></i></div>
+    <img class="ground-flower f1" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcUlEQVQ4y2NgGAW0B28NdP7PVpL6T5bG/aqaYM0w9kU2TtI0lygzg2mSXQHSgIzJ8gLIZgU3tf9qUar/yQ5AsXYGBq9+DfIMEEhGNQDEJwuADCBZM7LftQu0wAaA+CSFB8iQaFczMA3CZDkf5hJ8BgAAxodHN8UEDfgAAAAASUVORK5CYII=" alt="">
+    <img class="ground-flower f2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAUklEQVQ4y2NgGAXDHfx/4/8fhMnW/O+a5f+Pc1VJNwSkAaZxb5YS2CCyDCFbMwyI17D8B2GyNHr1a/wPXa0Lpsm2HWYACJPlEpABZHsDBIixGQCyM01OrS9sngAAAABJRU5ErkJggg==" alt="">
+    <img class="ground-flower f3" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAG1BMVEUAAABXrT9Ajy9/YTlwUy4fZRlaPx4QUhBMMhRxFB0lAAAAAXRSTlMAQObYZgAAAHBJREFUeNpjQAVMEIqRIZQBBAoUGYrdGRgYGFyCyk3SGBgYhEQdStwCQSpUzFgchAQYQHItDIwgBmuJEHsAAwMDm1ugYkgGAwODakiKhVurAgOTEpuIRwaTAkibqpMAA4jBJOEIokDKPQSgjAwGBgYArKANopKCfzUAAAAASUVORK5CYII=" alt="">
+    <img class="torch-img tc1" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAUUlEQVQ4y2NgGAWDHPy/wfD/fz/Df/IN+D/9PwiQbcD8+oD/ueFm5BswtdTtf6irHmUucDJVoswAilxAsRdAAWhrIEuZF6z1pClzgbmWOF4DAKo0LKGREL3rAAAAAElFTkSuQmCC" alt="">
+    <img class="torch-img tc2" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAUUlEQVQ4y2NgGAWDHPy/wfD/fz/Df/IN+D/9PwiQbcD8+oD/ueFm5BswtdTtf6irHmUucDJVoswAilxAsRdAAWhrIEuZF6z1pClzgbmWOF4DAKo0LKGREL3rAAAAAElFTkSuQmCC" alt="">
+    <div class="creeper-eyes" aria-hidden="true"><i></i><i></i></div>
     <div class="ground"></div>
   </div>
 </header>
 
 <main id="main">
-  <section class="section" id="achievements" aria-labelledby="ach-title">
-    <h2 id="ach-title"><span class="block-icon grass"></span> Achievements Unlocked</h2>
+  <section class="section reveal" id="achievements" aria-labelledby="ach-title">
+    <h2 id="ach-title"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEXV//Z359GNrbGioqIe0NaPj49/f390dHQjlphnZ2fHnuD/AAAAiElEQVR42gVAMQrCMBR93sChg45WmgsI4lwQM4qShK5C3sdRoT9kLTi42SEtva3AR9GcogO1OC+LQpbzc84bwvlmHHyToMzFaCCi/Layyj3StbLGkujKvl5u8YCx9XmlDHiY6WWH+xGTXkrdzQlkdGH8eEg3hXVlA9zuq6e2IeTtfDRJQbIn6f6qxS+NaJn2aQAAAABJRU5ErkJggg==" alt="" width="40" height="40"> Achievements Unlocked</h2>
     <p class="section-sub">Every legendary friendship has a trophy wall. Here’s yours.</p>
     <div class="cards">
-      <article class="card achievement">
-        <div class="ach-icon">🤝</div>
+      <article class="card achievement reveal">
+        <img class="ach-icon" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9++747qXq24TRp11B5n/Fh0IAu0agWyOFQA8RGs9sAAAAAXRSTlMAQObYZgAAAGZJREFUeNpjQAIcHR0NYEazsbEFmDFZUMkSzJjiZOIJZkwMcYwEM6YWqlaCGdOcTDLBmjuTzWYADeAwmeyWkpkygYFhZpOQscdMsIEuLplgxTM6OjrBDE63tAlQRgqEwTBzJgMDAwCBcRls3IDM1wAAAABJRU5ErkJggg==" alt="Totem of Undying">
         <p class="ach-kicker">Achievement Unlocked!</p>
         <h3>Friends Since 2025</h3>
         <p>Since 2025, you’ve been my player two — through every game, every laugh, every random adventure.</p>
       </article>
-      <article class="card achievement">
-        <div class="ach-icon">🌱</div>
+      <article class="card achievement reveal">
+        <img class="ach-icon" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAVUlEQVR42mNgGAXYwSOB/ySJo4PMDRb/STYcGeg58/zHZzheC9BtACl2KVL5j2w4PgvgBqyB2kJYAw7biNaE7ncMjUheArkqH8k7JLmIZO+QpWFoAgAY9DgM7ldwswAAAABJRU5ErkJggg==" alt="Wheat seeds">
         <p class="ach-kicker">Achievement Unlocked!</p>
         <h3>Grow a Garden Duo</h3>
         <p>We planted, we watered, we waited, we harvested. Roblox Grow a Garden was better because we grew it together.</p>
       </article>
-      <article class="card achievement">
-        <div class="ach-icon">🎂</div>
+      <article class="card achievement reveal">
+        <img class="ach-icon" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAD//f7/+OL15sbVyKzwc1rHYSS4XSevWCPoNTWnUyCXSRrTIS2NQySwITJvMhg9HQvvivntAAAAAXRSTlMAQObYZgAAAHZJREFUeNptj0ESxCAIBIVhNRJd8//XZsBUTmkPVLfFgfKJPbwKTbCTQeQvYwiBhVN1/PrgjGIqomJ9GEdXy40e6xo/iKAqSaczLGgCGn2VdWKH7VdZ07Fd4TPC2ZrDm09MdwaW2uIdh/uks6xWKxOVnlwPn5ff7TkEkIU9dpsAAAAASUVORK5CYII=" alt="Cake">
         <p class="ach-kicker">Achievement Unlocked!</p>
         <h3>Birthday Robux</h3>
         <p>On my birthday, you gave me Robux. You didn’t have to — you just wanted my day to be special. I’ll never forget that.</p>
       </article>
-      <article class="card achievement">
-        <div class="ach-icon">⛏️</div>
+      <article class="card achievement reveal">
+        <img class="ach-icon" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAAz68srx6wnspqJZydoTh5JNhUOPzYoHgsIJSBDqdTeAAAAAXRSTlMAQObYZgAAAEZJREFUeNpjwArKywvANLuQsXoqmFU509iDAQKSLCE0W4TRBDAjpWHyBIgAw+QJEAGGSRMgAgwTJ0AEGDihAlAtUEYHms0AO88PQ5cytswAAAAASUVORK5CYII=" alt="Diamond pickaxe">
         <p class="ach-kicker">Achievement Unlocked!</p>
         <h3>A Minecraft Account</h3>
         <p>You gave me a whole Minecraft account — a whole new world to explore, build, and survive in. That’s a legendary gift.</p>
       </article>
-      <article class="card achievement wide">
-        <div class="ach-icon">⭐</div>
+      <article class="card achievement wide reveal">
+        <img class="ach-icon" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9/6ja4uLg4nfL1ta5ycnS0gCIpKRkkJBVa2uOynhjAAAAAXRSTlMAQObYZgAAAEpJREFUeNpjwA4aoDRHJZTRrj4BwmgVhTA6SkQqQSyOUhcR10qQCkXBZMHwCSARV9NwsL6ZJaKVENVTxaHap7tDGZyVDFAwAdliAFlNENjnSBVaAAAAAElFTkSuQmCC" alt="Nether star">
         <p class="ach-kicker">Achievement Unlocked!</p>
         <h3>And So Much More</h3>
         <p>And more. More kindness, more fun, more memories than I can fit in one inventory. Thank you for all of it, ajthegamer.</p>
@@ -89,42 +109,58 @@
     </div>
   </section>
 
-  <section class="section dark" id="quest" aria-labelledby="quest-title">
-    <h2 id="quest-title"><span class="block-icon diamond"></span> Quest Log: Our Adventure</h2>
+  <section class="section dark reveal" id="crafting" aria-labelledby="craft-title">
+    <h2 id="craft-title"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAANlBMVEX////Y2Ni1tbXCnWK4lF+vj1WfhE2WdEF+YjdnUCxzOSBLKxhBIw44IRYoHgsbFg0ZFAwRDggy6vjwAAAAlElEQVR42h2OQW7DQBDDKO04hdse+v9vtk1sxx4F2YsOIkBQP/8Jn5fIuIO+TeTaB4zNkjEk3Zu9C9EURZhIA06K57gA8+TrsTaFej0iY1h5H45DIPwxDSNM/ZJNmOLg1rQ5AE6M+/eM7eEbGBMRC0IypUuC9HZp7AvF1UGzY1w5PmaniRHRAoWUlgDNrUyWkVIEeQEDCkhYTUzCNgAAAABJRU5ErkJggg==" alt="" width="40" height="40"> Crafting: One Best Friend</h2>
+    <p class="section-sub">Some recipes aren’t in the crafting book. This one is.</p>
+    <div class="craft-wrap card reveal">
+      <div class="craft-grid" aria-label="Crafting recipe for ajthegamer">
+        <div class="craft-cell" title="Grow a Garden seeds"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAVUlEQVR42mNgGAXYwSOB/ySJo4PMDRb/STYcGeg58/zHZzheC9BtACl2KVL5j2w4PgvgBqyB2kJYAw7biNaE7ncMjUheArkqH8k7JLmIZO+QpWFoAgAY9DgM7ldwswAAAABJRU5ErkJggg==" alt="Seeds"></div>
+        <div class="craft-cell" title="Birthday cake"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAD//f7/+OL15sbVyKzwc1rHYSS4XSevWCPoNTWnUyCXSRrTIS2NQySwITJvMhg9HQvvivntAAAAAXRSTlMAQObYZgAAAHZJREFUeNptj0ESxCAIBIVhNRJd8//XZsBUTmkPVLfFgfKJPbwKTbCTQeQvYwiBhVN1/PrgjGIqomJ9GEdXy40e6xo/iKAqSaczLGgCGn2VdWKH7VdZ07Fd4TPC2ZrDm09MdwaW2uIdh/uks6xWKxOVnlwPn5ff7TkEkIU9dpsAAAAASUVORK5CYII=" alt="Cake"></div>
+        <div class="craft-cell" title="Minecraft account pickaxe"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAAz68srx6wnspqJZydoTh5JNhUOPzYoHgsIJSBDqdTeAAAAAXRSTlMAQObYZgAAAEZJREFUeNpjwArKywvANLuQsXoqmFU509iDAQKSLCE0W4TRBDAjpWHyBIgAw+QJEAGGSRMgAgwTJ0AEGDihAlAtUEYHms0AO88PQ5cytswAAAAASUVORK5CYII=" alt="Diamond pickaxe"></div>
+        <div class="craft-cell" title="Golden heart"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFxJREFUeNpjQAHsMEYGjFEAodjS2wvAdGBESjiIlWokKGRaDmIYGxs7h4MYzs4uzp5ARmmIa0gwmBEa6hocCTI21DXUdQKIkRrqEgZiMEwLS81kAAHO8soJSC4AAKL1E97Kij+BAAAAAElFTkSuQmCC" alt="Golden apple"></div>
+        <div class="craft-cell center-cell" title="Diamond friend"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAAD////V//ah++hK7dks4NggxbUaqqcckZoRcnoUXlN/hNeyAAAAAXRSTlMAQObYZgAAAF1JREFUeNpjwApmzoTQnIJCE8CMiS5GWWABEWNltwVghpCQC4gx0dHFuKwKxHByNm4DM8SMTdpBjEku5eVpXUAGl3taWtkCECM8La0YxGBY4WKcBTaZa9WqBUg2AwByXRcdUQ3W3QAAAABJRU5ErkJggg==" alt="Diamond"></div>
+        <div class="craft-cell" title="Emerald generosity"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAADb/+uv/c2C9q1B84QX3WIAqiwAlSkAexgAUwAALQC5+lfcAAAAAXRSTlMAQObYZgAAAENJREFUeNpjwApmzoTQnCKuE8CMiSpuUWABIRW31AUghmqQWhmUYdaGxgg2a4UyPEpBDIZpFe1WEAPTgTJgsGoVVpsBDRwS6h42ddsAAAAASUVORK5CYII=" alt="Emerald"></div>
+        <div class="craft-cell" title="Totem: always there"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9++747qXq24TRp11B5n/Fh0IAu0agWyOFQA8RGs9sAAAAAXRSTlMAQObYZgAAAGZJREFUeNpjQAIcHR0NYEazsbEFmDFZUMkSzJjiZOIJZkwMcYwEM6YWqlaCGdOcTDLBmjuTzWYADeAwmeyWkpkygYFhZpOQscdMsIEuLplgxTM6OjrBDE63tAlQRgqEwTBzJgMDAwCBcRls3IDM1wAAAABJRU5ErkJggg==" alt="Totem of Undying"></div>
+        <div class="craft-cell" title="Nether star: legendary"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9/6ja4uLg4nfL1ta5ycnS0gCIpKRkkJBVa2uOynhjAAAAAXRSTlMAQObYZgAAAEpJREFUeNpjwA4aoDRHJZTRrj4BwmgVhTA6SkQqQSyOUhcR10qQCkXBZMHwCSARV9NwsL6ZJaKVENVTxaHap7tDGZyVDFAwAdliAFlNENjnSBVaAAAAAElFTkSuQmCC" alt="Nether star"></div>
+        <div class="craft-cell" title="Ender pearl: always shows up"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAACM9OIszbE0mYglhHQbe2sQXlELTUIMNzAGOTEDJiC5a2thAAAAAXRSTlMAQObYZgAAAFtJREFUeNpjwAo4OqB0swmE1WyS5rIAJGAiVJ7mBWIYas4szwLJOM1aNb0MKLc4HchwAzKWgBhmQAaXe+XMIisGIMOtvFwRpJhhabozUAYktCxtFZACsVYh2wwA2BYa2KT1S0MAAAAASUVORK5CYII=" alt="Ender pearl"></div>
+      </div>
+      <div class="craft-arrow" aria-hidden="true">➜</div>
+      <div class="craft-result" id="craftResult" tabindex="0" role="button" aria-label="Craft ajthegamer">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEUAAAAOPzYIJSAz68uk/fArx6weincVY1VoTh5JNhUoHguJZycazUdMAAAAAXRSTlMAQObYZgAAAExJREFUGNN1jsENwDAMAgGndpLuv29/jZFa/+4QwkA/ks5jyPky8cHxwyQAxslZNAaYiux9Zlb4A0XjNcVu1r0hvYacGwB0Rq0OSC4ehwkBE0lygnsAAAAASUVORK5CYII=" alt="Diamond sword">
+        <p>ajthegamer</p>
+        <small>Legendary Friend · Unbreakable</small>
+      </div>
+    </div>
+    <p class="craft-note" id="craftNote">Tap the result to craft!</p>
+  </section>
+
+  <section class="section reveal" id="quest" aria-labelledby="quest-title">
+    <h2 id="quest-title"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAeElEQVQ4y2NgGBJg+QqP/yBMtuZXr47/v3V3FWmGwGwFafzz5xMYgwwiyhCYrTCNyBhkYHuH5X+ibcWGQWowDIFpxGUzuitQDCFFMywsMFwAEiBkCCw2cIYBPkNgtuLUjMsQEL37YDlhjdgMgWkkSTOyIWRppDsAABifRorVNHrHAAAAAElFTkSuQmCC" alt="" width="40" height="40"> Quest Log: Our Adventure</h2>
     <ol class="timeline">
-      <li>
-        <span class="quest-dot">2025</span>
-        <div><h3>New Player Joined</h3><p>Gabriel met ajthegamer. A friendship spawned — and it never despawned.</p></div>
-      </li>
-      <li>
-        <span class="quest-dot">🌱</span>
-        <div><h3>The Garden Days</h3><p>Grow a Garden in Roblox: seeds, sprinklers, giant crops, and two friends checking their plants like it was a full-time job.</p></div>
-      </li>
-      <li>
-        <span class="quest-dot">🎂</span>
-        <div><h3>Birthday Surprise</h3><p>ajthegamer gave Gabriel Robux on his birthday. Best loot drop ever.</p></div>
-      </li>
-      <li>
-        <span class="quest-dot">⛏️</span>
-        <div><h3>Into a New World</h3><p>ajthegamer gave Gabriel a Minecraft account. New world, new adventures, same best friend.</p></div>
-      </li>
-      <li>
-        <span class="quest-dot">❤️</span>
-        <div><h3>Quest Continues…</h3><p>And more — because with a friend like you, the adventure never really ends.</p></div>
-      </li>
+      <li class="reveal"><span class="quest-dot"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAoklEQVQ4y82Tyw2AIBBEKUKjXXCiDGMHnKiEaqjCOuhmzZAMQVw/RzaZoMvMCwIaM2Q550TT72BKqSjGKN77Or6C1mWpZpistRehh3kIXjWsBZ9AFwhensIhBBXyC7Bvm8g0lfETgE3TIAD0YezTDYAmqw0c81yf4YGwIhWQcy5iYVXs8SgRvgHaz2CAId4JHqEabiEtqAdw/vNG0thrzB/vBGBOD7CWHulfAAAAAElFTkSuQmCC" alt=""></span>
+        <div><h3>2025 — New Player Joined</h3><p>Gabriel met ajthegamer. A friendship spawned — and it never despawned.</p></div></li>
+      <li class="reveal"><span class="quest-dot"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAAD/wXf/pz//jgkzvjDTag0fmhysOQADZwN1KAIAUACpRFtLAAAAAXRSTlMAQObYZgAAAFlJREFUeNpjQAYsbjBWSgOYyeaR0ubBAAIZHikJYMbkiLYVIJrdSHVWWwOIoagcuQIkVCpoWtkBkipSDp3FAZIJMq1kYAAxTCMngBnF4SAapHYmAwTMZEAFAGk6EunKqLlxAAAAAElFTkSuQmCC" alt=""></span>
+        <div><h3>The Garden Days</h3><p>Grow a Garden in Roblox: seeds, sprinklers, giant crops, and two friends checking their plants like it was a full-time job.</p></div></li>
+      <li class="reveal"><span class="quest-dot"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAD//f7/+OL15sbVyKzwc1rHYSS4XSevWCPoNTWnUyCXSRrTIS2NQySwITJvMhg9HQvvivntAAAAAXRSTlMAQObYZgAAAHZJREFUeNptj0ESxCAIBIVhNRJd8//XZsBUTmkPVLfFgfKJPbwKTbCTQeQvYwiBhVN1/PrgjGIqomJ9GEdXy40e6xo/iKAqSaczLGgCGn2VdWKH7VdZ07Fd4TPC2ZrDm09MdwaW2uIdh/uks6xWKxOVnlwPn5ff7TkEkIU9dpsAAAAASUVORK5CYII=" alt=""></span>
+        <div><h3>Birthday Surprise</h3><p>ajthegamer gave Gabriel Robux on his birthday. Best loot drop ever.</p></div></li>
+      <li class="reveal"><span class="quest-dot"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAAz68srx6wnspqJZydoTh5JNhUOPzYoHgsIJSBDqdTeAAAAAXRSTlMAQObYZgAAAEZJREFUeNpjwArKywvANLuQsXoqmFU509iDAQKSLCE0W4TRBDAjpWHyBIgAw+QJEAGGSRMgAgwTJ0AEGDihAlAtUEYHms0AO88PQ5cytswAAAAASUVORK5CYII=" alt=""></span>
+        <div><h3>Into a New World</h3><p>ajthegamer gave Gabriel a Minecraft account. New world, new adventures, same best friend.</p></div></li>
+      <li class="reveal"><span class="quest-dot"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFxJREFUeNpjQAHsMEYGjFEAodjS2wvAdGBESjiIlWokKGRaDmIYGxs7h4MYzs4uzp5ARmmIa0gwmBEa6hocCTI21DXUdQKIkRrqEgZiMEwLS81kAAHO8soJSC4AAKL1E97Kij+BAAAAAElFTkSuQmCC" alt=""></span>
+        <div><h3>Quest Continues…</h3><p>And more — because with a friend like you, the adventure never really ends.</p></div></li>
     </ol>
 
-    <div class="playground">
-      <h3>⛏️ Mini Mining Break</h3>
-      <p>Tap a block to break it. Tap again to place it back. Find the diamond!</p>
+    <div class="playground card reveal">
+      <h3><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAAAz68srx6wnspqJZyceindoTh5JNhUOPzYoHgsIJSBnmo+OAAAAAXRSTlMAQObYZgAAAEBJREFUeNpjQAEcDVBGowRUQFgDKmBsngBmLFQOngBmcC03tYLIlU2GMNg9uRZABCYwQAQyGSCgBJcAw0wGVAAAdKIMO6K/xjAAAAAASUVORK5CYII=" alt="" width="28" height="28"> Mini Mining Break</h3>
+      <p>Tap a block to mine it. Tap again to place it back. There are diamonds hiding in the stone!</p>
       <div class="blocks" id="blocks" role="group" aria-label="Breakable blocks"></div>
-      <p class="mined" id="minedCount" aria-live="polite">Blocks mined: 0</p>
+      <p class="mined" id="minedCount" aria-live="polite">Blocks mined: 0 · Diamonds found: 0</p>
     </div>
   </section>
 
-  <section class="section" id="letter" aria-labelledby="letter-title">
-    <h2 id="letter-title"><span class="block-icon gold"></span> A Letter For You</h2>
-    <article class="letter card">
+  <section class="section dark reveal" id="letter" aria-labelledby="letter-title">
+    <h2 id="letter-title"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJFBMVEUAAADg7+/E1tbmx4ytvLzOrG2Nm59ahJl6cWJ6b2BqYVJcRBeILO9mAAAAAXRSTlMAQObYZgAAAFtJREFUeNpjQAWCLhCaUVDEAcIQSwMzuBQT2BNAjKVOG8AMrmCXaLYCIGOxZUp0OkjAuKM1GixgbGG6ASRgYWEcDdZi3AEWYFjcDBFgWGoBEWDgiohmgIDdEAEA4s8U0Gw0/8QAAAAASUVORK5CYII=" alt="" width="40" height="40"> A Letter For You</h2>
+    <article class="letter card reveal">
+      <img class="letter-seal" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFxJREFUeNpjQAHsMEYGjFEAodjS2wvAdGBESjiIlWokKGRaDmIYGxs7h4MYzs4uzp5ARmmIa0gwmBEa6hocCTI21DXUdQKIkRrqEgZiMEwLS81kAAHO8soJSC4AAKL1E97Kij+BAAAAAElFTkSuQmCC" alt="" width="56" height="56">
       <p class="letter-to">Dear ajthegamer,</p>
       <p>I just want to say thank you. Really.</p>
       <p>We’ve been friends since 2025, and in that time you’ve done so much for me. We played Grow a Garden together in Roblox, and those simple moments — planting, growing, laughing — became some of my favourite memories.</p>
@@ -135,25 +171,17 @@
       <p class="letter-sign">Your friend,<br><strong>Gabriel</strong></p>
     </article>
     <div class="center">
-      <button class="mc-btn green big" id="appreciateBtn2" type="button">❤️ Send appreciation XP</button>
+      <button class="mc-btn green big" id="appreciateBtn2" type="button"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAt0lEQVQ4y2NgoCX4+r///40nUWBMluZAG+b/uopMYJokQ2CaYRhkCAgTbQhIIUUGwAwBaboANYzkcIB5Ywc5BiBrLtpg9n8VKYYgaz75f+L/yA3hYEOIcglIM8jfW4GKTgPZIM2WE3zghhwgZAiy7UeAbJBm9VJrMA0yYCc0YHEaAIs+mN+RDTjwf+r/7aQagOyFE0AX7SJkADZDQBgUmDuI0YwtJcJSIQiDwoiklAjCIE0wjE0dAJs0FKvHezfcAAAAAElFTkSuQmCC" alt="" width="24" height="24"> Send appreciation XP</button>
       <p class="counter" id="xpCounter" aria-live="polite"></p>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="hotbar" role="list" aria-label="Memory hotbar">
-    <div class="slot" role="listitem" tabindex="0" title="Seed — Grow a Garden days"><span>🌱</span><small>Seed</small></div>
-    <div class="slot" role="listitem" tabindex="0" title="Cake — birthday Robux"><span>🎂</span><small>Cake</small></div>
-    <div class="slot selected" role="listitem" tabindex="0" title="Pickaxe — the Minecraft account"><span>⛏️</span><small>Pickaxe</small></div>
-    <div class="slot" role="listitem" tabindex="0" title="Heart — friendship since 2025"><span>❤️</span><small>Heart</small></div>
-    <div class="slot" role="listitem" tabindex="0" title="Star — and so much more"><span>⭐</span><small>Star</small></div>
-    <div class="slot" role="listitem" tabindex="0" title="Diamond — a rare friend"><span>💎</span><small>Diamond</small></div>
-    <div class="slot" role="listitem" tabindex="0" title="Map — adventures still to come"><span>🗺️</span><small>Map</small></div>
-    <div class="slot" role="listitem" tabindex="0" title="Book — this letter"><span>📖</span><small>Letter</small></div>
-    <div class="slot" role="listitem" tabindex="0" title="Torch — you light up the server"><span>🔦</span><small>Torch</small></div>
-  </div>
-  <p>Built with ❤️ by Gabriel for <strong>ajthegamer</strong> · Friends since 2025 · Fan-made tribute, not affiliated with Minecraft, Mojang, Microsoft, or Roblox.</p>
+  <p class="hotbar-label" id="hotbarLabel">Memory Hotbar — tap an item</p>
+  <div class="hotbar" role="list" aria-label="Memory hotbar" id="hotbar"></div>
+  <p>Built with ❤️ by Gabriel for <strong>ajthegamer</strong> · Friends since 2025</p>
+  <p class="fineprint">Fan-made tribute. Not affiliated with Mojang or Microsoft. Minecraft textures belong to Mojang.</p>
 </footer>
 
 <div id="fx" aria-hidden="true"></div>
