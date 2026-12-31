@@ -137,7 +137,6 @@ backBtn.addEventListener('click',()=>{clickSnd();goTo(stage-1);});
 nextBtn.addEventListener('click',()=>{if(done[stage]&&stage<TOTAL-1){popSnd();goTo(stage+1);}});
 $('#startBtn').addEventListener('click',e=>{burstAt(e.currentTarget,[TEX.diamond,TEX.experience_bottle,TEX.nether_star],16);levelSnd();goTo(1);});
 document.addEventListener('keydown',e=>{
-  if(document.body.classList.contains('explore'))return;
   if(e.key==='ArrowRight'&&done[stage]&&stage<TOTAL-1)goTo(stage+1);
   else if(e.key==='ArrowLeft'&&stage>0)goTo(stage-1);
   else if((e.key==='f'||e.key==='F')&&stage===7&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))appreciate(null);
@@ -275,15 +274,6 @@ $('#copyBtn').addEventListener('click',async e=>{
   popSnd();setTimeout(()=>e.currentTarget.textContent='🔗 Copy site link',2600);
 });
 $('#replayBtn').addEventListener('click',()=>location.reload());
-$('#exploreBtn').addEventListener('click',()=>{
-  document.body.classList.remove('quest-mode');document.body.classList.add('explore');
-  $('#returnQuestBtn').hidden=false;stopFireworks();window.scrollTo(0,0);
-  showToast('Free Explore Unlocked!',TEX.filled_map);levelSnd();
-});
-$('#returnQuestBtn').addEventListener('click',()=>{
-  document.body.classList.add('quest-mode');document.body.classList.remove('explore');
-  $('#returnQuestBtn').hidden=true;goTo(7);
-});
 /* fireworks */
 const fw=$('#fireworks'),fwCtx=fw.getContext('2d');let fwParts=[],fwRunning=false,fwUntil=0;
 function sizeFw(){fw.width=innerWidth;fw.height=innerHeight;}
